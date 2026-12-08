@@ -8,6 +8,16 @@
 
 > A list of neat projects made in Austria
 
+## :cloud: Installation
+
+```sh
+# Using npm
+npm install --save made-in-austria
+
+# Using yarn
+yarn add made-in-austria
+```
+
 ## Contents
 
 
@@ -1038,6 +1048,19 @@
 | 7 | [@znake](https://github.com/znake)/[**znake-vim**](https://github.com/znake/znake-vim) | A customized Railscasts theme I use in VIM |  |
 | 2 | [@allanberger](https://github.com/allanberger)/[**vimfiles**](https://github.com/allanberger/vimfiles) | Vimfiles optimized for developing in Python |  |
 | 2 | [@linluk](https://github.com/linluk)/[**my-dot-files**](https://github.com/linluk/my-dot-files) | this is where i save my dot files |  |
+## :memo: Documentation
+
+### madeInAustria <sup><small><kbd>type</kbd></small></sup>
+
+A list of neat projects made in Austria.
+
+Usage:
+
+```js
+const madeInAustria = require("made-in-austria")
+// => [{ language: "JavaScript", stars: 10524, author: "enyo", name: "dropzone", ... }, ...]
+```
+
 ## :question: Get Help
 
 There are a few ways to get help:
