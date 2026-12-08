@@ -40,9 +40,12 @@
 
 | :star2: | Name | Description | 🌍  |
 | ------- | ---- | ----------- | --- |
+| 29431 | [@mxstbr](https://github.com/mxstbr)/[**react-boilerplate**](https://github.com/react-boilerplate/react-boilerplate) | A highly scalable, offline-first foundation with the best developer experience and a focus on performance and best practices. | [:arrow_upper_right:](https://www.reactboilerplate.com) |
 | 10524 | [@enyo](https://github.com/enyo)/[**dropzone**](https://github.com/enyo/dropzone) | Dropzone is an easy to use drag'n'drop library. It supports image previews and shows nice progress bars. | [:arrow_upper_right:](http://www.dropzonejs.com) |
+| 6383 | [@pa7](https://github.com/pa7)/[**heatmap.js**](https://github.com/pa7/heatmap.js) | JavaScript Library for HTML5 canvas based heatmaps | [:arrow_upper_right:](https://www.patrick-wied.at/static/heatmapjs/) |
 | 1841 | [@michael](https://github.com/michael)/[**github**](https://github.com/michael/github) | A higher-level wrapper around the Github API. Intended for the browser. |  |
 | 1597 | [@nikgraf](https://github.com/nikgraf)/[**belle**](https://github.com/nikgraf/belle) | Configurable React Components with great UX. |  |
+| 1490 | [@nikgraf](https://github.com/nikgraf)/[**carte-blanche**](https://github.com/carteb/carte-blanche) | An isolated development space with integrated fuzz testing for your components. See them individually, explore them in different states and quickly and confidently develop them. |  |
 | 1418 | [@nikgraf](https://github.com/nikgraf)/[**draft-js-plugins**](https://github.com/draft-js-plugins/draft-js-plugins) | React Plugin Architecture for Draft.js including Slack-Like Emojis, FB-Like Mentions and Stickers. |  |
 | 1372 | [@okonet](https://github.com/okonet)/[**react-dropzone**](https://github.com/okonet/react-dropzone) | Simple HTML5 drag-drop zone with React.js. | [:arrow_upper_right:](http://okonet.ru/react-dropzone/) |
 | 1175 | [@enyo](https://github.com/enyo)/[**opentip**](https://github.com/enyo/opentip) | Opentip is an open source javascript tooltip based on the protoype framework. | [:arrow_upper_right:](http://www.opentip.org) |
@@ -726,9 +729,15 @@
 
 | :star2: | Name | Description | 🌍  |
 | ------- | ---- | ----------- | --- |
+| 74785 | [@mitsuhiko](https://github.com/mitsuhiko)/[**flask**](https://github.com/pallets/flask) | The Python micro framework for building web applications. | [:arrow_upper_right:](https://flask.palletsprojects.com) |
+| 17872 | [@mitsuhiko](https://github.com/mitsuhiko)/[**click**](https://github.com/pallets/click) | Python composable command line interface toolkit | [:arrow_upper_right:](https://click.palletsprojects.com) |
+| 11839 | [@mitsuhiko](https://github.com/mitsuhiko)/[**jinja**](https://github.com/pallets/jinja) | A very fast and expressive template engine. | [:arrow_upper_right:](https://jinja.palletsprojects.com) |
+| 6892 | [@mitsuhiko](https://github.com/mitsuhiko)/[**werkzeug**](https://github.com/pallets/werkzeug) | The comprehensive WSGI web application library. | [:arrow_upper_right:](https://werkzeug.palletsprojects.com) |
+| 3146 | [@mitsuhiko](https://github.com/mitsuhiko)/[**itsdangerous**](https://github.com/pallets/itsdangerous) | Safely pass trusted data to untrusted environments and back. | [:arrow_upper_right:](https://itsdangerous.palletsprojects.com) |
 | 1278 | [@mitsuhiko](https://github.com/mitsuhiko)/[**flask-sqlalchemy**](https://github.com/mitsuhiko/flask-sqlalchemy) | Adds SQLAlchemy support to Flask | [:arrow_upper_right:](http://flask-sqlalchemy.pocoo.org/) |
 | 957 | [@jrief](https://github.com/jrief)/[**django-angular**](https://github.com/jrief/django-angular) | Let AngularJS play well with Django | [:arrow_upper_right:](http://django-angular.awesto.com/) |
 | 737 | [@mitsuhiko](https://github.com/mitsuhiko)/[**pipsi**](https://github.com/mitsuhiko/pipsi) | pip script installer |  |
+| 704 | [@mitsuhiko](https://github.com/mitsuhiko)/[**markupsafe**](https://github.com/pallets/markupsafe) | Safely add untrusted strings to HTML/XML markup. | [:arrow_upper_right:](https://markupsafe.palletsprojects.com) |
 | 502 | [@jrief](https://github.com/jrief)/[**django-websocket-red…**](https://github.com/jrief/django-websocket-redis) | Websockets for Django applications using Redis as message queue | [:arrow_upper_right:](http://django-websocket-redis.awesto.com/) |
 | 418 | [@mitsuhiko](https://github.com/mitsuhiko)/[**flask-oauth**](https://github.com/mitsuhiko/flask-oauth) | OAuth Support for Flask | [:arrow_upper_right:](http://flask.pocoo.org/) |
 | 412 | [@mitsuhiko](https://github.com/mitsuhiko)/[**python-modernize**](https://github.com/mitsuhiko/python-modernize) | Modernizes Python code for eventual Python 3 migration. Build on top of 2to3 |  |
